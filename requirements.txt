@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+ibm-watson
+transformers
+torch
+librosa
+soundfile
+streamlit-webrtc
